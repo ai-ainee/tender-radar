@@ -65,8 +65,8 @@
       "outcome": "CRM_UPDATED"
     },
     "GEM/2026/B/8068366": {
-      "last_ai_attempt": "2026-11-22",
-      "outcome": "CRM_UPDATED"
+      "last_ai_attempt": "2026-11-29",
+      "outcome": "DUPLICATE"
     },
     "GEM/2026/B/8135487": {
       "last_ai_attempt": "2026-11-27",
@@ -85,7 +85,7 @@
       "outcome": "CRM_UPDATED"
     },
     "GEM/2026/B/8171786": {
-      "last_ai_attempt": "2026-11-22",
+      "last_ai_attempt": "2026-11-29",
       "outcome": "CRM_UPDATED"
     },
     "GEM/2026/B/8175444": {
