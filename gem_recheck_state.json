@@ -24,6 +24,10 @@
       "last_ai_attempt": "2026-11-24",
       "outcome": "TRASH"
     },
+    "GEM/2026/B/7579790": {
+      "last_ai_attempt": "2026-12-03",
+      "outcome": "CRM_UPDATED"
+    },
     "GEM/2026/B/7583903": {
       "last_ai_attempt": "2026-11-27",
       "outcome": "DUPLICATE"
@@ -121,8 +125,8 @@
       "outcome": "TRASH"
     },
     "GEM/2026/B/8307798": {
-      "last_ai_attempt": "2026-11-26",
-      "outcome": "REVIEW"
+      "last_ai_attempt": "2026-12-03",
+      "outcome": "CRM_UPDATED"
     }
   },
   "version": 1
