@@ -1912,3 +1912,4 @@ capex|gail|5|mw|2026-11|faridabad,haryana
 partnership|neilsoftlimited|Autodesk technologies (Revit Forma Tandem APS)||2026-11|india
 hiring|aestheticengineerspvtltd|Senior AutoCAD Designer||2024-01|kolkata,westbengal,india
 expansion|jabilinc.|1.2 million|sq ft|2026-06|pune,maharashtra
+hiring|krishnaglobalservicespvt.ltd.|AutoCAD Plant 3D|software license|2026-12|bengaluru,karnataka
