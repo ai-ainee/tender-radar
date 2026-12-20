@@ -69,8 +69,8 @@
       "outcome": "CRM_UPDATED"
     },
     "GEM/2026/B/8002435": {
-      "last_ai_attempt": "2026-12-12",
-      "outcome": "CRM_UPDATED"
+      "last_ai_attempt": "2026-12-20",
+      "outcome": "DUPLICATE"
     },
     "GEM/2026/B/8024594": {
       "last_ai_attempt": "2026-11-12",
@@ -160,9 +160,17 @@
       "last_ai_attempt": "2026-12-19",
       "outcome": "CRM_UPDATED"
     },
+    "GEM/2026/B/8398840": {
+      "last_ai_attempt": "2026-12-20",
+      "outcome": "TRASH"
+    },
     "GEM/2026/B/8401508": {
       "last_ai_attempt": "2026-12-17",
       "outcome": "MANUAL"
+    },
+    "GEM/2026/B/8415079": {
+      "last_ai_attempt": "2026-12-20",
+      "outcome": "REVIEW"
     }
   },
   "version": 1
