@@ -1915,3 +1915,4 @@ expansion|jabilinc.|1.2 million|sq ft|2026-06|pune,maharashtra
 hiring|krishnaglobalservicespvt.ltd.|AutoCAD Plant 3D|software license|2026-12|bengaluru,karnataka
 tender|departmentofdefenceproduction|Autocad Mechanical|software license|2026-12|india
 capex|shyammetalics|1800|cr inr|2026-12|westbengal,andhrapradesh
+expansion|kirbyindia|Centre of Engineering Excellence||2025-09|hyderabad
