@@ -81,7 +81,7 @@
       "outcome": "CRM_UPDATED"
     },
     "GEM/2026/B/8068366": {
-      "last_ai_attempt": "2026-12-23",
+      "last_ai_attempt": "2026-12-31",
       "outcome": "DUPLICATE"
     },
     "GEM/2026/B/8117324": {
@@ -165,7 +165,7 @@
       "outcome": "DUPLICATE"
     },
     "GEM/2026/B/8368617": {
-      "last_ai_attempt": "2026-12-11",
+      "last_ai_attempt": "2026-12-31",
       "outcome": "REVIEW"
     },
     "GEM/2026/B/8369299": {
@@ -187,6 +187,10 @@
     "GEM/2026/B/8415079": {
       "last_ai_attempt": "2026-12-29",
       "outcome": "CRM_UPDATED"
+    },
+    "GEM/2026/B/8445264": {
+      "last_ai_attempt": "2026-12-31",
+      "outcome": "REVIEW"
     }
   },
   "version": 1
